@@ -1,0 +1,15 @@
+﻿Umsätze;;;;;;;;;;;;;;;;;
+Konto;Filial-/Kontonummer;IBAN;Währung;;;;;;;;;;;;;;
+Beispiel Giro;000 0000001 00;DE09000000000000000001;EUR;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;
+1.11.2026 - 30.11.2026;;;;;;;;;;;;;;;;;
+Letzter Kontostand;;;;1.200,00;EUR;;;;;;;;;;;;
+Vorgemerkte und noch nicht gebuchte Umsätze sind nicht Bestandteil dieser Übersicht.;;;;;;;;;;;;;;;;;
+Buchungstag;Wert;Umsatzart;Begünstigter / Auftraggeber;Verwendungszweck;IBAN / Kontonummer;BIC;Kundenreferenz;Mandatsreferenz;Gläubiger ID;Fremde Gebühren;Betrag;Abweichender Empfänger;Anzahl der Aufträge;Anzahl der Schecks;Soll;Haben;Währung
+30.11.2026;30.11.2026;Gutschrift;Rentenkasse Beispiel;Rente 11/2026;DE25000000000000000004;;RENTE-11;;;;1.310,45;;;;;1.310,45;EUR
+18.11.2026;18.11.2026;Gutschrift;Apotheke am Beispielplatz;"Erstattung Zuzahlung; Beleg 7";DE95000000000000000005;;;;;;12,3;;;;;12,3;EUR
+16.11.2026;16.11.2026;Dauerauftrag;Erika Beispiel;Umbuchung Sparkonto;DE79000000000000000002;;;;;;-250;;;;-250;;EUR
+4.11.2026;4.11.2026;Lastschrift;Seniorenheim Beispielhof;Heimkosten 11/2026;DE52000000000000000003;;RE-2026-11;HEIM-0001;DE98ZZZ09999999999;;-980;;;;-980;;EUR
+2.11.2026;2.11.2026;Auszahlung;;Geldautomat Musterstadt;;;;;;;-50;;;;-50;;EUR
+2.11.2026;2.11.2026;Auszahlung;;Geldautomat Musterstadt;;;;;;;-50;;;;-50;;EUR
+Kontostand;30.11.2026;;;1.192,75;EUR;;;;;;;;;;;;

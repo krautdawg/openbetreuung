@@ -1,0 +1,107 @@
+/* OpenBetreuung brand tokens. Same names as the chassis; drop-in for src/web/styles/tokens.css.
+   Look: dove-blue field (--rail), white sheets, blue-black ink, one ink-blue action colour.
+   The double rule (--rule-*) is the signature: it stands only under a sum that matches the bank statement.
+   Two themes, one set of names: light-dark(light, dark). Printing is always light.
+   Contrast: node contrast.mjs (figures are in DESIGN.md). */
+
+@font-face { font-family: 'Besley Variable'; font-weight: 400 900; font-display: swap; src: url(../fonts/besley-latin-wght-normal.woff2) format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans Variable'; font-weight: 100 700; font-display: swap; src: url(../fonts/ibm-plex-sans-latin-wght-normal.woff2) format('woff2'); }
+
+:root {
+  color-scheme: light dark;
+
+  /* Surfaces */
+  --ground: light-dark(#eff3f7, #111922);          /* page */
+  --surface: light-dark(#fcfdfe, #1a2530);         /* sheets, tables, inputs */
+  --surface-sunk: light-dark(#dfe7ef, #263442);    /* hover rows, wells */
+  --rail: light-dark(#b3c7da, #22384d);            /* dove field: rail, landing field; keep in step with BRAND.themeColor */
+  --rail-raised: light-dark(#d0dde9, #314c66);     /* current rail entry */
+  --rail-ink: light-dark(#121d2a, #ebf1f7);
+  --rail-ink-muted: light-dark(#2f4256, #bccddd);
+
+  /* Ink */
+  --ink: light-dark(#121d2a, #ebf1f7);
+  --ink-2: light-dark(#3a4a5b, #c0ccd8);
+  --ink-3: light-dark(#4f6072, #a3b3c2);           /* meta, placeholders */
+  --ink-inverse: light-dark(#fcfdfe, #121d2a);
+  --ink-inverse-2: light-dark(#c3cfdb, #3a4a5b);
+  --line: light-dark(#cbd6e0, #34465a);            /* hairlines between rows */
+  --line-strong: light-dark(#6d7f91, #7f93a7);     /* control borders */
+
+  --scrim: light-dark(rgb(18 29 42 / 0.4), rgb(0 0 0 / 0.6));
+
+  /* White plate with dark print in both themes: signature field, QR code, paper preview */
+  --plate: #fcfdfe;
+  --plate-ink: #121d2a;
+
+  /* Action: primary buttons, links, focus, current selection */
+  --accent: light-dark(#164a7a, #9fc8ec);
+  --accent-hover: light-dark(#0e365c, #c2def5);
+  --accent-ink: light-dark(#fcfdfe, #0c2238);
+  --accent-soft: light-dark(#dbe8f4, #203d58);
+  --focus: light-dark(#164a7a, #c2def5);
+  --focus-on-inverse: light-dark(#9fc8ec, #164a7a);
+
+  /* State: always with icon and word */
+  --ok: light-dark(#24613c, #8ad0a2);
+  --ok-soft: light-dark(#dff0e5, #1a3827);
+  --warn: light-dark(#8a4100, #f5b36b);            /* open difference, due soon */
+  --warn-soft: light-dark(#fce9d4, #40290f);
+  --danger: light-dark(#a8221c, #ff9385);
+  --danger-soft: light-dark(#fae5e3, #451f1c);
+  --demo: light-dark(#e6d9f0, #d3c3e0);            /* demo banner only */
+  --demo-ink: #2a1a38;
+
+  /* Line colours (chart and category marks) */
+  --court-blau: light-dark(#2a659c, #7db3e4);
+  --court-gruen: light-dark(#24613c, #8ad0a2);
+  --court-rot: light-dark(#a8221c, #ff9385);
+  --court-gelb: light-dark(#8f6a00, #e3bf55);
+  --court-orange: light-dark(#a8530f, #f5b36b);
+  --court-tuerkis: light-dark(#0f6b6b, #63c2c0);
+  --court-grau: light-dark(#5f6f7f, #a3b3c2);
+  --court-schwarz: light-dark(#121d2a, #ebf1f7);
+
+  /* Type */
+  --font-text: 'IBM Plex Sans Variable', 'IBM Plex Sans', system-ui, sans-serif;
+  --font-display: 'Besley Variable', 'Besley', Georgia, serif;
+  --text-xs: 0.9375rem;   /* 15px meta */
+  --text-sm: 1rem;        /* 16px dense tables, labels */
+  --text-md: 1.125rem;    /* 18px body */
+  --text-lg: 1.25rem;     /* 20px */
+  --text-xl: 1.5rem;      /* 24px section heads */
+  --text-2xl: clamp(1.875rem, 1.4rem + 1.6vw, 2.5rem);  /* page titles 30 to 40px */
+  --text-sum: clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem);   /* closing sums in the app */
+  --leading: 1.5;
+
+  /* Space: 8px grid, 4px half step */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  /* The signature */
+  --rule-w: 2px;          /* thickness of one stroke */
+  --rule-gap: 4px;        /* air between the two strokes */
+
+  --radius: 3px;
+  --control-h: 48px;
+  --rail-w: 264px;
+  --rail-w-collapsed: 72px;
+  --sheet-w: min(560px, 100vw);
+  --shadow-sheet: -12px 0 32px light-dark(rgb(18 29 42 / 0.14), rgb(0 0 0 / 0.5)), 0 0 0 1px light-dark(transparent, #34465a);
+  --shadow-pop: 0 12px 32px light-dark(rgb(18 29 42 / 0.18), rgb(0 0 0 / 0.55)), 0 0 0 1px light-dark(transparent, #34465a);
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 150ms;
+  --t-med: 220ms;
+}
+
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+/* Paper stays paper: prints use the light values whatever the screen shows. */
+@media print { :root, :root[data-theme] { color-scheme: light; } }

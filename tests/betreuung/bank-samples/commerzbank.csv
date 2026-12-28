@@ -1,0 +1,8 @@
+﻿Buchungstag;Wertstellung;Umsatzart;Buchungstext;Betrag;Währung;IBAN Kontoinhaber;Kategorie;Sender;Empfänger;Verwendungszweck
+30.11.2026;30.11.2026;Zinsen/Entgelte;Information zum Konto;0;EUR;DE09000000000000000001;;;;
+30.11.2026;30.11.2026;Gutschrift;Rentenkasse Beispiel Rente 11/2026 DE25000000000000000004 End-to-End-Ref.: RENTE-11;1310,45;EUR;DE09000000000000000001;;Rentenkasse Beispiel;;Rente 11/2026
+18.11.2026;18.11.2026;Gutschrift;"Apotheke am Beispielplatz Erstattung Zuzahlung; Beleg 7 DE95000000000000000005";12,3;EUR;DE09000000000000000001;;Apotheke am Beispielplatz;;"Erstattung Zuzahlung; Beleg 7"
+16.11.2026;16.11.2026;Dauerauftrag;Erika Beispiel Umbuchung Sparkonto DE79000000000000000002;-250;EUR;DE09000000000000000001;;;Erika Beispiel;Umbuchung Sparkonto
+04.11.2026;04.11.2026;Lastschrift;Seniorenheim Beispielhof Heimkosten 11/2026 DE52000000000000000003 End-to-End-Ref.: RE-2026-11 Mandatsref: HEIM-0001 Gläubiger-ID: DE98ZZZ09999999999;-980;EUR;DE09000000000000000001;;;Seniorenheim Beispielhof;Heimkosten 11/2026
+02.11.2026;02.11.2026;Auszahlung;Geldautomat Musterstadt;-50;EUR;DE09000000000000000001;;;;Geldautomat Musterstadt
+02.11.2026;02.11.2026;Auszahlung;Geldautomat Musterstadt;-50;EUR;DE09000000000000000001;;;;Geldautomat Musterstadt

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.krautdawg/openbetreuung",
+  "title": "OpenBetreuung",
+  "description": "Accounts, deadlines and court papers for volunteer legal guardians in Germany. Reads and proposes.",
+  "repository": { "url": "https://github.com/krautdawg/openbetreuung", "source": "github" },
+  "websiteUrl": "https://github.com/krautdawg/openbetreuung/blob/main/docs/agents.md",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://{host}/mcp",
+      "variables": {
+        "host": {
+          "description": "Host name of your OpenBetreuung installation, e.g. app.example.org. Public demo: openbetreuung.saas-killer.de",
+          "default": "openbetreuung.saas-killer.de",
+          "isRequired": true
+        }
+      }
+    }
+  ]
+}

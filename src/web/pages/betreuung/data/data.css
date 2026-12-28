@@ -1,0 +1,12 @@
+/* What goes with a deletion: one number per line, like an addition without a sum. */
+.goes { max-width: 34rem; margin: var(--s-4) 0 var(--s-5); }
+.goes > li { display: flex; justify-content: space-between; gap: var(--s-4); padding: var(--s-2) 0; }
+.case-data .section > p { max-width: 62ch; }
+.case-data .section > p + p { margin-top: var(--s-3); }
+.case-data form { max-width: 34rem; }
+.case-data .alert { max-width: 62ch; margin: var(--s-4) 0; }
+.case-data .alert ul { margin: var(--s-2) 0 0; padding-left: var(--s-5); }
+.last-export { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3) var(--s-5); max-width: 62ch; margin-top: var(--s-5); padding: var(--s-4) 0; border-block: 1px solid var(--line); border-top: 1.5px solid var(--ink); }
+.last-export b, .last-export small { display: block; }
+.last-export small { color: var(--ink-2); font-size: var(--text-sm); }
+@media (max-width: 700px) { .last-export .btn, .case-data .actions-row .btn { flex: 1 1 100%; } }

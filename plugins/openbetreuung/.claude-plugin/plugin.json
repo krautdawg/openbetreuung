@@ -1,0 +1,21 @@
+{
+  "name": "openbetreuung",
+  "version": "0.1.0",
+  "description": "Connects Claude Code to an OpenBetreuung installation over MCP (OAuth sign-in, no token in any file) and adds three tasks for volunteer legal guardians in Germany: close the month, draft the yearly report, explain where things stand.",
+  "author": {
+    "name": "OpenBetreuung",
+    "url": "https://github.com/krautdawg/openbetreuung"
+  },
+  "homepage": "https://github.com/krautdawg/openbetreuung/blob/main/docs/agents.md",
+  "privacyPolicyUrl": "https://github.com/krautdawg/openbetreuung/blob/main/plugins/openbetreuung/README.md#privacy",
+  "repository": "https://github.com/krautdawg/openbetreuung",
+  "license": "AGPL-3.0-only",
+  "userConfig": {
+    "instance_url": {
+      "type": "string",
+      "title": "Adresse Deiner Installation",
+      "description": "Die Adresse, unter der Deine App läuft, ohne /mcp. Zum Ausprobieren die Demo: https://openbetreuung.saas-killer.de",
+      "required": true
+    }
+  }
+}

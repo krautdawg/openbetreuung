@@ -1,0 +1,32 @@
+/* Hallmark · shape: app screen · genre: editorial · theme: custom · one printed page, always light · signature: the double stroke under a proven sum · scope: app · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R5 V4 · weakest: V, a court paper should look like one; the double stroke is the only device */
+@import url('./tokens.css');
+@import url('./sum.css');
+@page { size: A4; margin: 0; }
+:root { color-scheme: light; }
+html { font-size: 14.667px; } /* 11pt */
+body { background: var(--plate); font-size: 1rem; line-height: 1.4; }
+.a4 { display: flex; flex-direction: column; width: 794px; height: 1122px; margin-inline: auto; padding: 48px 76px 48px 96px; }
+header { display: grid; grid-template-columns: 1fr auto; gap: 20px 40px; }
+.who { grid-column: 1 / 3; color: var(--ink-2); font-size: 0.875rem; }
+.az span { display: block; color: var(--ink-2); font-size: 0.875rem; }
+.az b { font-size: 1.125rem; }
+h1 { margin-top: 28px; font-size: 2.125rem; }
+.intro { max-width: none; margin-top: 8px; font-size: 1.0625rem; }
+.add { margin-top: 20px; font-size: 1.125rem; }
+.add > div { padding: 4px 0; }
+.add .total dd { font-size: 1.875rem; }
+.small { max-width: none; margin-top: 8px; color: var(--ink-2); font-size: 0.875rem; }
+h2 { margin: 20px 0 4px; font: 600 1.0625rem/1.3 var(--font-text); letter-spacing: 0; }
+th, td { padding: 8px 12px 4px 0; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: baseline; font-size: 0.9375rem; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { border-bottom: 1.5px solid var(--ink); font-size: 0.875rem; font-weight: 600; white-space: nowrap; }
+.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .ds { --rule-w: 1px; --rule-gap: 3px; font-weight: 600; }
+.wide, .oath { max-width: none; }
+.oath { margin-top: 20px; }
+.sign { display: grid; grid-template-columns: 5fr 7fr; gap: 32px; margin-top: 40px; }
+.sign span { padding-top: 4px; border-top: 1px solid var(--ink); font-size: 0.875rem; }
+footer { margin-top: auto; padding-top: 8px; color: var(--ink-2); font-size: 0.84rem; }
+footer p { max-width: none; }
+@media print { body { background: none; } }

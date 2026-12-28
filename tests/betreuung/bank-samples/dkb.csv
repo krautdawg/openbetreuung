@@ -1,0 +1,11 @@
+﻿"Girokonto";"DE09000000000000000001"
+
+"Kontostand vom 30.11.2026:";"1.192,75 €"
+""
+"Buchungsdatum";"Wertstellung";"Status";"Zahlungspflichtige*r";"Zahlungsempfänger*in";"Verwendungszweck";"Umsatztyp";"IBAN";"Betrag (€)";"Gläubiger-ID";"Mandatsreferenz";"Kundenreferenz"
+"30.11.26";"30.11.26";"Gebucht";"Rentenkasse Beispiel";"Erika Beispiel";"Rente 11/2026";"Eingang";"DE25000000000000000004";"1.310,45";"";"";"RENTE-11"
+"18.11.26";"18.11.26";"Gebucht";"Apotheke am Beispielplatz";"Erika Beispiel";"Erstattung Zuzahlung; Beleg 7";"Eingang";"DE95000000000000000005";"12,3";"";"";""
+"16.11.26";"16.11.26";"Gebucht";"Erika Beispiel";"Erika Beispiel";"Umbuchung Sparkonto";"Ausgang";"DE79000000000000000002";"-250";"";"";""
+"04.11.26";"04.11.26";"Gebucht";"Erika Beispiel";"Seniorenheim Beispielhof";"Heimkosten 11/2026";"Ausgang";"DE52000000000000000003";"-980";"DE98ZZZ09999999999";"HEIM-0001";"RE-2026-11"
+"02.11.26";"02.11.26";"Gebucht";"Erika Beispiel";"";"Geldautomat Musterstadt";"Ausgang";"";"-50";"";"";""
+"02.11.26";"02.11.26";"Gebucht";"Erika Beispiel";"";"Geldautomat Musterstadt";"Ausgang";"";"-50";"";"";""

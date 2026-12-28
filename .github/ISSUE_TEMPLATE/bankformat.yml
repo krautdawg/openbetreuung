@@ -1,0 +1,43 @@
+name: Bankformat
+description: Eine Bankdatei wird nicht oder falsch gelesen, oder sie klappt. (English is fine, too.)
+title: "[Bank]: "
+labels: ["bank-format"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Häng die Bankdatei nicht an**, auch nicht geschwärzt, und keine Screenshots mit echten Buchungen. Sie enthält Daten der betreuten Person. Never attach the bank file."
+  - type: input
+    id: bank
+    attributes:
+      label: Bank und Format · Bank and format
+      placeholder: z. B. Sparkasse, CSV-CAMT V8, heruntergeladen im Dezember 2026
+    validations:
+      required: true
+  - type: dropdown
+    id: ergebnis
+    attributes:
+      label: Was ist passiert? · What happened?
+      options:
+        - Alles richtig, Anzahl, Beträge und Bestand mit dem Auszug verglichen
+        - Die App kennt die Datei nicht
+        - Beträge, Tage oder Vorzeichen sind falsch
+        - Fehlermeldung
+    validations:
+      required: true
+  - type: textarea
+    id: kopf
+    attributes:
+      label: Kopfzeile der Tabelle und eine erfundene Zeile · Header row and one invented line
+      description: Nur die Namen der Spalten und eine Zeile mit ausgedachten Werten in derselben Schreibweise.
+      placeholder: |
+        Buchungstag;Empfänger;Verwendungszweck;Betrag
+        01.12.2026;Apotheke am Markt;Rezept;-12,50
+  - type: textarea
+    id: meldung
+    attributes:
+      label: Meldung der App · Message of the app
+  - type: textarea
+    id: herkunft
+    attributes:
+      label: Wie hast Du uns gefunden, und was nutzt Du heute? · How did you find us, and what do you use today?
+      description: Freiwillig. Zum Beispiel Suche, Zeitung, Empfehlung; Papier, Excel oder ein anderes Programm.

@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- Banner of the README, the plugin and the social preview. Colours from ../tokens.css; render with render.mjs. -->
+<html lang="de"><meta charset="utf-8"><title>Banner</title>
+<style>
+@font-face{font-family:Besley;src:url(../fonts/besley-latin-wght-normal.woff2);font-weight:400 900}
+@font-face{font-family:Plex;src:url(../fonts/ibm-plex-sans-latin-wght-normal.woff2);font-weight:100 700}
+:root{--rail:light-dark(#b3c7da,#22384d);--ink:light-dark(#121d2a,#ebf1f7);--ink-2:light-dark(#2f4256,#bccddd);--sheet:light-dark(#fcfdfe,#1a2530);--meta:light-dark(#4f6072,#a3b3c2);--line:light-dark(#cbd6e0,#34465a);--ok:light-dark(#24613c,#8ad0a2);color-scheme:light}
+.dark{color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{height:100vh;background:var(--rail);color:var(--ink);font:400 19px/1.45 Plex,sans-serif;display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center;padding:0 64px;overflow:hidden}
+.mark{display:flex;align-items:center;gap:12px;font:600 26px/1 Besley,serif}
+.mark svg{width:36px;fill:var(--ink)}
+h1{font:600 54px/1.08 Besley,serif;letter-spacing:-.02em;margin:26px 0 18px}
+h1 span{display:block;white-space:nowrap}
+.sub{color:var(--ink-2);max-width:42ch;font-size:21px}
+.sheet{background:var(--sheet);border-radius:3px;padding:22px 26px 20px;white-space:nowrap}
+.ask{font-weight:600;padding-bottom:14px;border-bottom:1.5px solid var(--ink);margin-bottom:8px}
+.row{display:flex;justify-content:space-between;gap:20px;padding:7px 0}
+.row b{font-weight:400;font-variant-numeric:tabular-nums}
+.sum{border-top:1px solid var(--line);margin-top:4px;padding-top:12px;align-items:baseline}
+.sum b{font:600 32px/1.1 Besley,serif;padding-bottom:7px;border-bottom:7px double var(--ink)}
+.ok{color:var(--ok);font-weight:600;margin-top:12px;display:flex;gap:9px;align-items:center}
+.ok svg{width:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.made{color:var(--meta);font-size:16px}
+.compact{grid-template-columns:1fr;gap:20px;padding:26px 36px;align-content:center;font-size:18px}
+.compact .cut{display:none}.compact .sum{border:0}.compact h1{font-size:40px;margin:12px 0 0}.compact .sub{display:none}.compact .mark{font-size:22px}.compact .mark svg{width:30px}
+.compact .sheet{padding:14px 22px}.compact .row{padding:3px 0}.compact .ask{padding-bottom:8px;margin-bottom:4px}.compact .sum b{font-size:28px}.compact .ok{margin-top:6px}
+.compact .sum{padding-top:8px}
+.social{gap:42px;padding:0 56px}.social h1{font-size:58px}.social .sub{font-size:23px}.social .row{padding:11px 0}
+</style>
+<body>
+<div>
+  <div class="mark"><svg viewBox="0 0 32 32"><path fill-rule="evenodd" d="M16 1.500c6 0 10.500 4 10.500 9.500S22 20.500 16 20.500 5.500 16.500 5.500 11 10 1.500 16 1.500Zm0 2c-3.200 0-5.200 3-5.200 7.500s2 7.500 5.200 7.500 5.200-3 5.200-7.500-2-7.500-5.200-7.500Z"/><path d="M3 23.500h26V26H3zM3 28.500h26V31H3z"/></svg>OpenBetreuung</div>
+  <h1><span>Damit die Rechnung</span><span>fürs Betreuungs&shy;gericht</span><span>aufgeht.</span></h1>
+  <p class="sub">Quelloffene App für ehrenamtliche Betreuerinnen und Betreuer. Mit MCP-Server und Plugin für Claude&nbsp;Code.</p>
+</div>
+<div class="sheet">
+  <p class="ask">Stimmt mein Girokonto mit der Bank?</p>
+  <div class="row cut"><span>Bestand am 1.12.2025</span><b>3.218,40 €</b></div>
+  <div class="row cut"><span>Einnahmen</span><b>+ 16.056,24 €</b></div>
+  <div class="row cut"><span>Ausgaben</span><b>− 16.033,92 €</b></div>
+  <div class="row sum"><span>Bestand am 30.11.2026</span><b>3.240,72 €</b></div>
+  <p class="ok"><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>Stimmt mit dem Kontoauszug.</p>
+  <p class="made">Beispiel mit erfundenen Zahlen.</p>
+</div>
+<script>const p=new URLSearchParams(location.search);document.body.className=p.get('v');document.documentElement.className=p.get('theme')</script>
+</body></html>

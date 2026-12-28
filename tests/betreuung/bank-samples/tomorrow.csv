@@ -1,0 +1,7 @@
+account_type,booking_date,valuta_date,sender_or_recipient,iban,booking_type,description,category,amount,currency
+Checking,2026-11-30,2026-11-30,Rentenkasse Beispiel,DE25000000000000000004,Credit Note,Rente 11/2026,Income,1310.45,EUR
+Checking,2026-11-18,2026-11-18,Apotheke am Beispielplatz,DE95000000000000000005,Transfer,Erstattung Zuzahlung; Beleg 7,Health,12.30,EUR
+Checking,2026-11-16,2026-11-16,Erika Beispiel,DE79000000000000000002,Transfer,Umbuchung Sparkonto,Savings,-250.00,EUR
+Checking,2026-11-04,2026-11-04,Seniorenheim Beispielhof,DE52000000000000000003,Direct Debit,Heimkosten 11/2026,Housing,-980.00,EUR
+Checking,2026-11-02,2026-11-02,,,Card Payment,Geldautomat Musterstadt,Cash,-50.00,EUR
+Checking,2026-11-02,2026-11-02,,,Card Payment,Geldautomat Musterstadt,Cash,-50.00,EUR

@@ -1,0 +1,58 @@
+/* Papers for the court: the list, one paper beside its preview, its texts (prototype app-rechnungslegung.html). */
+.paper-page > .section:first-of-type, .final > div > .section:first-child { margin-top: 0; }
+.paper-page .page-head a { display: inline-flex; align-items: center; min-height: 48px; }
+.paper-lead { max-width: 62ch; margin-bottom: var(--s-4); color: var(--ink-2); }
+.paper-note { max-width: 62ch; margin-bottom: var(--s-5); }
+.paper-state { margin-top: var(--s-5); }
+.paper-alert { font-size: inherit; }
+.paper-alert p + p { margin-top: var(--s-2); }
+
+.papers { max-width: 860px; }
+.papers > li { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s-5); }
+.papers > li > * { grid-column: 1; justify-self: start; }
+.papers > li > .btn { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+.papers b a, .papers small a { display: inline-flex; align-items: center; min-height: 48px; }
+.papers b a { font-size: var(--text-lg); }
+.pick-file { cursor: pointer; }
+.pick-file:focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.final { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-7); }
+.final > :only-child { max-width: 860px; }
+.add--big { max-width: 640px; font-size: var(--text-lg); }
+.add--big .add .total dd:not(.word) { --rule-w: 3px; --rule-gap: 5px; font-size: clamp(2rem, 1.2rem + 2.4vw, 3.25rem); }
+/* A whole sentence beside the strokes wraps on a phone. */
+.add--big .add .total .word { white-space: normal; }
+.add--big .add > .total:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.paper-acts { margin-top: var(--s-5); }
+/* The paper stays a white plate in both themes. */
+.paper-sheet { position: sticky; top: var(--s-5); align-self: start; margin: 0; }
+.paper-sheet iframe { display: block; width: 100%; aspect-ratio: 210 / 290; border: 1px solid var(--line-strong); background: #fff; color-scheme: light; }
+.paper-sheet figcaption { margin-top: var(--s-3); color: var(--ink-2); font-size: var(--text-sm); }
+.checks a, .warning a { display: flex; align-items: center; width: fit-content; min-height: 48px; font-weight: 600; }
+
+.paper-form { max-width: 640px; }
+.paper-form .hint, .paper-form .error { font-size: var(--text-sm); color: var(--ink-2); }
+.paper-form .error { color: var(--danger); }
+.paper-form .select { width: 100%; }
+.paper-form .field > .btn { align-self: flex-start; margin-top: var(--s-2); }
+.paper-report { gap: var(--s-6); }
+.paper-report > .field > label, .paper-report > .form > .field:last-child > label, .ticks > legend, .more > summary { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 600; line-height: 1.25; }
+.bare, .ticks { min-width: 0; margin: 0; padding: 0; border: 0; }
+.ticks { display: grid; gap: var(--s-3); max-width: 640px; }
+.ticks > legend { padding: 0; margin-bottom: var(--s-2); }
+.ticks > p, .more > p { color: var(--ink-2); }
+.ticks > label, .warning label { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--s-3); align-items: center; min-height: 48px; cursor: pointer; }
+.ticks > label { border-bottom: 1px solid var(--line); margin-top: calc(-1 * var(--s-3)); }
+.ticks input[type='checkbox'] { width: 22px; height: 22px; margin: 0; accent-color: var(--accent); }
+.warning { padding: var(--s-3) 0 var(--s-1); border-top: 1px solid var(--line); }
+.warning + .warning { margin-top: calc(-1 * var(--s-3)); }
+.ticks + .paper-lead { margin-top: var(--s-5); }
+.more > summary { min-height: 48px; padding: var(--s-3) 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); cursor: pointer; }
+.more > p, .more > .form { margin-top: var(--s-4); }
+
+@media (max-width: 1080px) { .final { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 700px) {
+  .papers > li { grid-template-columns: minmax(0, 1fr); }
+  .papers > li > .btn { grid-column: 1; grid-row: auto; margin-top: var(--s-2); }
+  .paper-acts .btn { flex: 1 1 auto; }
+}

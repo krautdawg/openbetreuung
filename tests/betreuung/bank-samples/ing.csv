@@ -1,0 +1,20 @@
+Umsatzanzeige;Datei erstellt am: 01.12.2026 09:15
+
+IBAN;DE09000000000000000001
+Kontoname;Girokonto
+Bank;ING
+Kunde;Erika Beispiel
+Zeitraum;01.11.2026 - 30.11.2026
+Saldo;1.192,75;EUR
+
+Sortierung;Datum absteigend
+
+In der CSV-Datei finden Sie alle bereits gebuchten Umsätze. Die vorgemerkten Umsätze werden nicht aufgenommen, auch wenn sie in Ihrem Internetbanking angezeigt werden.
+
+Buchung;Wertstellungsdatum;Auftraggeber/Empfänger;Buchungstext;Verwendungszweck;Referenz;Saldo;Währung;Betrag;Währung
+30.11.2026;30.11.2026;Rentenkasse Beispiel;Gutschrift;Rente 11/2026;RENTE-11;1.192,75;EUR;1.310,45;EUR
+18.11.2026;18.11.2026;Apotheke am Beispielplatz;Gutschrift;"Erstattung Zuzahlung; Beleg 7";;-117,70;EUR;12,30;EUR
+16.11.2026;16.11.2026;Erika Beispiel;Dauerauftrag;Umbuchung Sparkonto;;-130,00;EUR;-250,00;EUR
+04.11.2026;04.11.2026;Seniorenheim Beispielhof;Lastschrift;Heimkosten 11/2026;RE-2026-11;120,00;EUR;-980,00;EUR
+02.11.2026;02.11.2026;;Auszahlung;Geldautomat Musterstadt;;1.100,00;EUR;-50,00;EUR
+02.11.2026;02.11.2026;;Auszahlung;Geldautomat Musterstadt;;1.150,00;EUR;-50,00;EUR

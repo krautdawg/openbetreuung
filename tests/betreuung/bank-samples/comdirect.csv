@@ -1,0 +1,14 @@
+;
+"Umsätze Girokonto";"Zeitraum: 01.11.2026 - 30.11.2026";
+"Neuer Kontostand";"1.192,75 EUR";
+
+"Buchungstag";"Wertstellung (Valuta)";"Vorgang";"Buchungstext";"Umsatz in EUR";
+"offen";"--";"Kartenverfügung";" Buchungstext: Beispielmarkt ";"-15,99";
+"30.11.2026";"30.11.2026";"Gutschrift";" Auftraggeber: Rentenkasse Beispiel Kto/IBAN: DE25000000000000000004 Buchungstext: Rente 11/2026 Ref. BEISPIEL0006/1 ";"1.310,45";
+"18.11.2026";"18.11.2026";"Gutschrift";" Auftraggeber: Apotheke am Beispielplatz Kto/IBAN: DE95000000000000000005 Buchungstext: Erstattung Zuzahlung; Beleg 7 Ref. BEISPIEL0005/1 ";"12,30";
+"16.11.2026";"16.11.2026";"Dauerauftrag";" Empfänger: Erika Beispiel Kto/IBAN: DE79000000000000000002 Buchungstext: Umbuchung Sparkonto Ref. BEISPIEL0004/1 ";"-250,00";
+"04.11.2026";"04.11.2026";"Lastschrift";" Empfänger: Seniorenheim Beispielhof Kto/IBAN: DE52000000000000000003 Buchungstext: Heimkosten 11/2026 Ref. BEISPIEL0003/1 ";"-980,00";
+"02.11.2026";"02.11.2026";"Auszahlung";" Buchungstext: Geldautomat Musterstadt Ref. BEISPIEL0002/1 ";"-50,00";
+"02.11.2026";"02.11.2026";"Auszahlung";" Buchungstext: Geldautomat Musterstadt Ref. BEISPIEL0001/1 ";"-50,00";
+
+"Alter Kontostand";"1.200,00 EUR";

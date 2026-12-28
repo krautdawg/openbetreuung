@@ -1,0 +1,8 @@
+"Auftragskonto";"Buchungstag";"Valutadatum";"Buchungstext";"Verwendungszweck";"Glaeubiger ID";"Mandatsreferenz";"Kundenreferenz (End-to-End)";"Sammlerreferenz";"Lastschrift Ursprungsbetrag";"Auslagenersatz Ruecklastschrift";"Beguenstigter/Zahlungspflichtiger";"Kontonummer/IBAN";"BIC (SWIFT-Code)";"Betrag";"Waehrung";"Info"
+"DE09000000000000000001";"01.12.26";"02.12.26";"FOLGELASTSCHRIFT";"Rechnung 12/2026";"DE98ZZZ09999999999";"TEL-1";"";"";"";"";"Telefon Beispiel GmbH";"DE95000000000000000005";"";"-29,99";"EUR";"Umsatz vorgemerkt"
+"DE09000000000000000001";"30.11.26";"30.11.26";"GUTSCHRIFT";"Rente 11/2026";"";"";"RENTE-11";"";"";"";"Rentenkasse Beispiel";"DE25000000000000000004";"";"1310,45";"EUR";"Umsatz gebucht"
+"DE09000000000000000001";"18.11.26";"18.11.26";"GUTSCHRIFT";"Erstattung Zuzahlung; Beleg 7";"";"";"";"";"";"";"Apotheke am Beispielplatz";"DE95000000000000000005";"";"12,30";"EUR";"Umsatz gebucht"
+"DE09000000000000000001";"16.11.26";"16.11.26";"DAUERAUFTRAG";"Umbuchung Sparkonto";"";"";"";"";"";"";"Erika Beispiel";"DE79000000000000000002";"";"-250,00";"EUR";"Umsatz gebucht"
+"DE09000000000000000001";"04.11.26";"04.11.26";"LASTSCHRIFT";"Heimkosten 11/2026";"DE98ZZZ09999999999";"HEIM-0001";"RE-2026-11";"";"";"";"Seniorenheim Beispielhof";"DE52000000000000000003";"";"-980,00";"EUR";"Umsatz gebucht"
+"DE09000000000000000001";"02.11.26";"02.11.26";"AUSZAHLUNG";"Geldautomat Musterstadt";"";"";"";"";"";"";"";"";"";"-50,00";"EUR";"Umsatz gebucht"
+"DE09000000000000000001";"02.11.26";"02.11.26";"AUSZAHLUNG";"Geldautomat Musterstadt";"";"";"";"";"";"";"";"";"";"-50,00";"EUR";"Umsatz gebucht"

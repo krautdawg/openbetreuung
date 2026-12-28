@@ -1,0 +1,7 @@
+﻿Bezeichnung Auftragskonto;IBAN Auftragskonto;BIC Auftragskonto;Bankname Auftragskonto;Buchungstag;Valutadatum;Name Zahlungsbeteiligter;IBAN Zahlungsbeteiligter;BIC (SWIFT-Code) Zahlungsbeteiligter;Buchungstext;Verwendungszweck;Betrag;Waehrung;Saldo nach Buchung;Bemerkung;Gekennzeichneter Umsatz;Glaeubiger ID;Mandatsreferenz
+Girokonto;DE09000000000000000001;;Beispielbank eG;30.11.2026;30.11.2026;Rentenkasse Beispiel;DE25000000000000000004;;Gutschrift;Rente 11/2026;1310,45;EUR;1192,75;;;;
+Girokonto;DE09000000000000000001;;Beispielbank eG;18.11.2026;18.11.2026;Apotheke am Beispielplatz;DE95000000000000000005;;Gutschrift;"Erstattung Zuzahlung; Beleg 7";12,30;EUR;-117,70;;;;
+Girokonto;DE09000000000000000001;;Beispielbank eG;16.11.2026;16.11.2026;Erika Beispiel;DE79000000000000000002;;Dauerauftrag;Umbuchung Sparkonto;-250,00;EUR;-130,00;;;;
+Girokonto;DE09000000000000000001;;Beispielbank eG;04.11.2026;04.11.2026;Seniorenheim Beispielhof;DE52000000000000000003;;Lastschrift;Heimkosten 11/2026;-980,00;EUR;120,00;;;DE98ZZZ09999999999;HEIM-0001
+Girokonto;DE09000000000000000001;;Beispielbank eG;02.11.2026;02.11.2026;;;;Auszahlung;Geldautomat Musterstadt;-50,00;EUR;1100,00;;;;
+Girokonto;DE09000000000000000001;;Beispielbank eG;02.11.2026;02.11.2026;;;;Auszahlung;Geldautomat Musterstadt;-50,00;EUR;1150,00;;;;

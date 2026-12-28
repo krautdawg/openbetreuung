@@ -1,0 +1,92 @@
+/* Parts of the pages of lane L1: setup, overview, deadlines, contacts, details. */
+.case-form { max-width: 640px; }
+.case-form .hint, .case-form .error, .sheet .case-form .hint { font-size: var(--text-sm); color: var(--ink-2); }
+.case-form .error { color: var(--danger); }
+.case-form .select { width: 100%; }
+.case-form .alert { font-size: inherit; }
+.case-form .alert p + p { margin-top: var(--s-2); }
+.case-form fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.case-form fieldset > legend { padding: 0; margin-bottom: var(--s-3); font-weight: 600; }
+
+/* One answer per row, the whole row is the target. */
+.answers label { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--s-1) var(--s-3); align-items: center; min-height: 56px; padding: var(--s-3); border-bottom: 1px solid var(--line-strong); cursor: pointer; }
+.answers label:first-of-type { border-top: 1.5px solid var(--ink); }
+.answers label:hover { background: var(--surface-sunk); }
+.answers label:has(input:checked) { background: var(--accent-soft); }
+.answers label:has(input:focus-visible) { outline: 2px solid var(--focus); outline-offset: -2px; }
+.answers input { width: 22px; height: 22px; margin: 0; accent-color: var(--accent); }
+.answers small { grid-column: 2; color: var(--ink-2); font-size: var(--text-sm); }
+
+/* Setup: where you are, then the question. */
+.setup-step { margin-bottom: var(--s-2); color: var(--ink-2); font-weight: 600; }
+.setup-step:focus { outline: none; }
+.setup .page-head { margin-bottom: var(--s-5); }
+.setup .actions-row { margin-top: var(--s-6); }
+.setup-saved { margin-top: var(--s-5); max-width: 62ch; color: var(--ink-2); }
+.setup-person { margin-bottom: var(--s-3); }
+
+/* A section that says in one line what it holds and opens for changes. */
+.fold { border-bottom: 1px solid var(--line); }
+.folds { border-top: 1.5px solid var(--ink); max-width: 860px; }
+.fold > summary { display: grid; grid-template-columns: minmax(0, 1fr) 24px; gap: var(--s-1) var(--s-3); align-items: center; padding: var(--s-4) 0; cursor: pointer; list-style: none; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary:hover h2 { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.fold > summary h2 { font-size: var(--text-lg); }
+.fold > summary p { grid-column: 1; color: var(--ink-2); overflow-wrap: anywhere; }
+.fold > summary svg { grid-row: 1 / span 2; grid-column: 2; transition: transform var(--t-fast) var(--ease); }
+.fold[open] > summary svg { transform: rotate(180deg); }
+.fold > .fold-body { padding: var(--s-2) 0 var(--s-6); }
+
+/* Deadlines and contacts: what, when, one button. */
+.duty { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s-5) !important; }
+.duty > * { grid-column: 1; }
+.duty > .btn { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+.duty .when { font-variant-numeric: tabular-nums; }
+.when.late { color: var(--danger); font-weight: 600; }
+.duty .remark { max-width: 62ch; white-space: pre-line; overflow-wrap: anywhere; }
+.rows small a { display: inline-block; padding-block: 2px; }
+.tell { max-width: 72ch; }
+.tell > li { padding: var(--s-3) 0; }
+.case-lead { max-width: 70ch; margin-bottom: var(--s-4); color: var(--ink-2); }
+.case-note { margin-top: var(--s-3); max-width: 75ch; color: var(--ink-2); }
+.done-list > summary { padding: var(--s-3) 0; font-weight: 600; cursor: pointer; }
+.contact-actions { grid-column: 2; grid-row: 1 / span 3; display: flex; flex-wrap: wrap; gap: var(--s-2); align-self: center; justify-content: flex-end; }
+
+/* Overview */
+.next > div { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-3); }
+.next > div > p { color: var(--ink-2); max-width: 56ch; }
+.next > div > .btn { margin-top: var(--s-2); }
+.accounts { width: 100%; border-collapse: collapse; border-top: 1.5px solid var(--ink); }
+.accounts th, .accounts td { padding: var(--s-3) var(--s-4) var(--s-3) 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.accounts .n { text-align: right; }
+.accounts :is(th, td):last-child { padding-right: 0; padding-left: var(--s-4); }
+.accounts thead th { color: var(--ink-2); font-size: var(--text-sm); font-weight: 600; }
+.accounts tbody th { font-weight: 600; }
+.accounts tbody th small { display: block; font-size: var(--text-sm); font-weight: 400; }
+.accounts tbody th a { display: inline-block; padding-block: 10px; }
+.case-section { margin-top: var(--s-7); }
+.page section > h2 { margin-bottom: var(--s-4); }
+.next h2 { margin-bottom: 0 !important; }
+.next + .case-section { margin-top: var(--s-6); }
+.list-cases b { font-size: var(--text-lg); }
+
+@media (max-width: 700px) {
+  .duty { grid-template-columns: minmax(0, 1fr); }
+  .duty > .btn, .contact-actions { grid-column: 1; grid-row: auto; justify-self: start; justify-content: flex-start; margin-top: var(--s-2); }
+  /* The table turns into rows: name on top, then label and amount. */
+  .accounts, .accounts tbody, .accounts tr, .accounts th, .accounts td { display: block; }
+  .accounts thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .accounts tr { padding: var(--s-2) 0 var(--s-4); border-bottom: 1px solid var(--line); }
+  .accounts tbody th, .accounts tbody td { padding: var(--s-1) 0; border: 0; }
+  .accounts tbody td, .accounts tbody td:last-child { display: flex; justify-content: space-between; gap: var(--s-4); padding-left: 0; }
+  .accounts tbody td::before { content: attr(data-l); color: var(--ink-2); text-align: left; white-space: normal; }
+  .setup .actions-row .btn { flex: 1 1 auto; }
+}
+
+/* The strokes hang below the line, so amounts in a row stay level. */
+.accounts .ds { margin-bottom: -12px; }
+@media (max-width: 700px) {
+  .accounts .ds { margin-bottom: 0; }
+  /* A button without a frame lines up with the text above it. */
+  .contact-actions .btn-ghost:first-child { margin-left: calc(var(--s-4) * -1); }
+}

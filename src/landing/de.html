@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenBetreuung: Rechnungslegung für ehrenamtliche Betreuer</title>
+<meta name="description" content="Quelloffene App für ehrenamtliche rechtliche Betreuerinnen und Betreuer: Konten führen, Fristen kennen, Papiere fürs Betreuungsgericht erstellen. Demo ohne Registrierung.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b3c7da" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#22384d" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://openbetreuung.saas-killer.de/">
+<link rel="alternate" hreflang="de" href="https://openbetreuung.saas-killer.de/">
+<link rel="alternate" hreflang="en" href="https://openbetreuung.saas-killer.com/">
+<link rel="alternate" hreflang="x-default" href="https://openbetreuung.saas-killer.de/">
+<link rel="icon" href="/app/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app/assets/landing.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="OpenBetreuung">
+<meta property="og:title" content="Damit die Rechnung fürs Betreuungsgericht aufgeht">
+<meta property="og:description" content="Quelloffene App für ehrenamtliche rechtliche Betreuerinnen und Betreuer: Konten führen, Fristen kennen, Papiere fürs Betreuungsgericht erstellen. Demo ohne Registrierung.">
+<meta property="og:url" content="https://openbetreuung.saas-killer.de/">
+<meta property="og:image" content="https://openbetreuung.saas-killer.de/landing/img/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<div class="field">
+<header class="top container">
+  <a class="wordmark" href="/" aria-label="OpenBetreuung, Startseite"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="M16 1.5c6 0 10.5 4 10.5 9.5S22 20.5 16 20.5 5.5 16.5 5.5 11 10 1.5 16 1.5Zm0 2c-3.200 0-5.200 3-5.200 7.500s2 7.500 5.200 7.500 5.200-3 5.200-7.500-2-7.500-5.200-7.500Z"/><path d="M3 23.5h26V26H3zM3 28.5h26V31H3z"/></svg>OpenBetreuung</a>
+  <nav aria-label="Seite"><a href="https://github.com/krautdawg/openbetreuung">Quellcode</a><a href="/?lang=en" hreflang="en" lang="en">English</a></nav>
+</header>
+<section class="hero container" id="main">
+  <h1><span>Damit die Rechnung </span><span>fürs Betreuungsgericht </span><span>aufgeht.</span></h1>
+  <div class="hero-do">
+    <p class="lead">Quelloffene App für ehrenamtliche Betreuerinnen und Betreuer, vom Kontoauszug bis zur Unterschrift.</p>
+    <a class="btn btn--primary" href="/app/">Demo öffnen</a>
+  </div>
+  <dl class="hero-sum">
+    <div><dt>Bestand am 1.12.2025</dt><dd>3.218,40&nbsp;€</dd></div>
+    <div><dt>Einnahmen im Jahr</dt><dd>+ 16.056,24&nbsp;€</dd></div>
+    <div><dt>Ausgaben im Jahr</dt><dd>− 16.033,92&nbsp;€</dd></div>
+    <div class="total"><dt>Bestand am 30.11.2026</dt><dd><span class="ds draw" data-state="geprueft">3.240,72&nbsp;€</span></dd><dd class="note">Stimmt mit dem Kontoauszug. Beispiel mit erfundenen Zahlen.</dd></div>
+  </dl>
+</section>
+</div>
+
+<main>
+<section class="section container check" aria-labelledby="h-check">
+  <div class="head"><h2 id="h-check">Zwei Striche gibt es erst, wenn der Kontoauszug passt</h2>
+  <p>Ein Strich heißt: ausgerechnet. Der zweite kommt dazu, sobald Deine Bank denselben Betrag nennt. Fehlt etwas, siehst Du wie viel und wo Du suchen kannst.</p></div>
+  <div class="try">
+    <dl class="compare">
+      <div><dt>Ausgerechnet</dt><dd><span class="ds before" data-state="offen">3.253,22&nbsp;€</span><span class="ds after draw" data-state="geprueft">3.240,72&nbsp;€</span></dd></div>
+      <div><dt>Auf dem Kontoauszug</dt><dd>3.240,72&nbsp;€</dd></div>
+      <div class="gap"><dt>Es fehlen</dt><dd><span class="before">12,50&nbsp;€</span><span class="after">0,00&nbsp;€</span></dd></div>
+    </dl>
+    <label class="entry"><input type="checkbox"><span><b>Diese Buchung eintragen</b> 30.11., Apotheke am Markt, 12,50&nbsp;€. In der Bankdatei stand sie noch als vorgemerkt.</span></label>
+  </div>
+</section>
+
+<section class="section container duties" aria-labelledby="h-duties">
+  <h2 id="h-duties">Nicht alle müssen alles einreichen</h2>
+  <table>
+    <thead><tr><th scope="col">Papier</th><th scope="col">Eltern, Kinder, Geschwister, Ehepartner</th><th scope="col">Tante, Nachbar, Freundin</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Vermögensverzeichnis</th><td>zu Beginn</td><td>zu Beginn</td></tr>
+      <tr><th scope="row">Jahresbericht</th><td>jedes Jahr</td><td>jedes Jahr</td></tr>
+      <tr><th scope="row">Vermögensübersicht</th><td><b>jedes Jahr</b>, seltener nur auf Anordnung</td><td>nur zum Ende der Betreuung</td></tr>
+      <tr><th scope="row">Rechnungslegung</th><td>nur auf Anordnung</td><td><b>jedes Jahr</b></td></tr>
+    </tbody>
+  </table>
+  <p class="source">Gilt, wenn Du das Vermögen verwaltest. Im Einzelfall entscheidet Dein Gericht. <a href="https://www.gesetze-im-internet.de/bgb/__1859.html">§&nbsp;1859</a>, <a href="https://www.gesetze-im-internet.de/bgb/__1863.html">§&nbsp;1863</a>, <a href="https://www.gesetze-im-internet.de/bgb/__1865.html">§&nbsp;1865</a> und <a href="https://www.gesetze-im-internet.de/bgb/__1872.html">§&nbsp;1872&nbsp;BGB</a>, gelesen am 28.12.2026.</p>
+</section>
+
+<section class="section container ledger" aria-labelledby="h-ledger">
+  <figure><picture><source srcset="/landing/img/buchungen-390-de-dark.webp" media="(max-width: 700px) and (prefers-color-scheme: dark)" width="780" height="1688"><source srcset="/landing/img/buchungen-390-de.webp" media="(max-width: 700px)" width="780" height="1688"><source srcset="/landing/img/buchungen-de-dark.webp" media="(prefers-color-scheme: dark)"><img src="/landing/img/buchungen-de.webp" alt="Buchungen eines Girokontos in der App: Datum, Empfänger, Zweck und Betrag, darunter der doppelt unterstrichene Bestand mit dem Hinweis „stimmt mit der Bank“. Alle Angaben erfunden." width="1860" height="1440" loading="lazy"></picture></figure>
+  <div class="head"><h2 id="h-ledger">Zwei gleiche Abhebungen bleiben zwei</h2>
+  <p>Du lädst die Datei Deiner Bank. Die App fragt nach, wo sie unsicher ist, und löscht nichts still. Sie nimmt CSV, XLSX, ODS und CAMT.053 und kennt die Spalten von Sparkasse, Volksbank, DKB, ING, Postbank, Commerzbank, comdirect und Tomorrow. Mit einer echten Datei geprüft ist bisher nur Tomorrow (XLSX), der Rest mit nachgebauten.</p></div>
+</section>
+
+<div class="field">
+<section class="section container paper" aria-labelledby="h-paper">
+  <div class="paper-text"><h2 id="h-paper">Am Ende liegt ein Papier zum Unterschreiben</h2>
+  <p>Gegliedert wie die Vordrucke in Nordrhein-Westfalen, Bayern, Niedersachsen, Baden-Württemberg und Brandenburg, Stand Dezember 2026. Das Gesetz schreibt kein Formular vor. Dein Gericht kann Einzelheiten vorgeben.</p>
+  <a href="/landing/beispiel-rechnungslegung.pdf">Beispiel als PDF ansehen</a></div>
+  <figure><img src="/landing/img/papier.webp" alt="Titelblatt einer Rechnungslegung mit Anfangsbestand, Einnahmen, Ausgaben, doppelt unterstrichenem Endbestand und Platz für die Unterschrift. Alle Angaben erfunden." width="1191" height="1684" loading="lazy"></figure>
+</section>
+</div>
+
+<section class="section container limits" aria-labelledby="h-limits">
+  <h2 id="h-limits">Das bleibt bei Dir</h2>
+  <ul>
+    <li><b>Belege beilegen.</b><span>Die Liste der App ist kein Beleg. Kontoauszüge gibt Dir die Bank.</span></li>
+    <li><b>Unterschreiben und einreichen.</b><span>Von Hand, auf Papier. Die App schickt nichts ans Gericht.</span></li>
+    <li><b>Dein Gericht fragen.</b><span>Beratung ist kostenlos, auch bei Betreuungsbehörde und Betreuungsverein.</span></li>
+  </ul>
+</section>
+
+<section class="section container ways" aria-labelledby="h-ways">
+  <h2 id="h-ways">Für echte Daten gibt es zwei Wege</h2>
+  <div>
+    <article><h3>Auf Deinem Server</h3>
+    <p>Quelloffen (AGPL-3.0), ein Docker-Image mit PostgreSQL. Kostenlos; um Updates und Datensicherung kümmerst Du Dich.</p>
+    <a href="https://github.com/krautdawg/openbetreuung">Anleitung und Quellcode</a></article>
+    <article id="gehostet"><h3>Gehostet von uns</h3>
+    <p>Dieselbe App, wir übernehmen Server, Updates und Datensicherung.</p>
+    <!--interest--><p>Geplant und noch nicht buchbar.</p>
+    <a href="%CONTACT_URL%">Interesse melden</a>
+    %INTEREST_NOTE%<!--/interest-->
+    <!--signup--><p>Preis und Testzeitraum stehen auf der Anmeldeseite.</p>
+    <a class="btn" href="%HOSTED_SIGNUP_URL%">Konto anlegen</a><!--/signup--></article>
+  </div>
+</section>
+
+<section class="section container agent" aria-labelledby="h-agent">
+  <h2 id="h-agent">Dein KI-Assistent darf vorschlagen, bestätigen musst Du</h2>
+  <div><p>MCP-Server für Claude und andere: <code>https://openbetreuung.saas-killer.de/mcp</code>. Er liest mit und schlägt Buchungen vor. Papiere abschließen kann er nicht.</p>
+  <p>Aus, bis Du ihn einschaltest. Was er liest, auch über die betreute Person, geht an seinen Anbieter.</p></div>
+</section>
+
+<section class="section container close" aria-labelledby="h-close">
+  <h2 id="h-close">Schau Dir ein ganzes Jahr mit erfundenen Zahlen an</h2>
+  <div class="close-do"><p>Ohne Registrierung. Trag keine echten Daten ein: Die Demo ist für alle offen.</p>
+  <a class="btn btn--primary" href="/app/">Demo öffnen</a></div>
+</section>
+</main>
+
+<footer class="container foot">
+  <p>OpenBetreuung ordnet Deine Angaben und erinnert an Fristen. Es berät nicht im Einzelfall und ersetzt keine Auskunft Deines Betreuungsgerichts.</p>
+  <!--signup--><nav aria-label="Verträge"><a href="%HOSTED_HOME%/kuendigen?lang=de">Verträge hier kündigen</a><a href="%HOSTED_HOME%/widerrufen?lang=de">Vertrag widerrufen</a></nav><!--/signup-->
+  %FOOTER%
+</footer>
+</body>
+</html>

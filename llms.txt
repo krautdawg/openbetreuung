@@ -1,0 +1,22 @@
+# OpenBetreuung
+
+> Open-source web app (AGPL-3.0-only) for volunteer legal guardians (ehrenamtliche Betreuerinnen und Betreuer) in Germany. It keeps the accounts of the person under guardianship, compares them with the bank to the cent, knows the deadlines and prepares the papers for the guardianship court (Betreuungsgericht). Self-hosted with Docker and PostgreSQL. It hands nothing in, has no live bank connection and gives no legal advice.
+
+App and guides are in German and English; the papers for the court are in German. Bank files: CSV, XLSX, ODS, CAMT.053. Only Tomorrow as XLSX has been tested with a real export, every other bank format with rebuilt files.
+
+## Guides
+
+- [Anleitung (Deutsch)](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/docs/anleitung.md): the whole user guide in one file: setup, every month, once a year, the end, export, error messages, terms, what the app does not do
+- [User guide (English)](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/docs/guide.md): the same guide in English, with the German court terms
+
+## For AI assistants
+
+- [Connecting agents (MCP)](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/docs/agents.md): how to connect Claude and other clients, what they may and may not do
+- [Tools of the MCP server](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/docs/tools.md): every operation an assistant can call, generated from the code
+- [Skill](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/plugins/openbetreuung/skills/openbetreuung/SKILL.md): how an agent works with OpenBetreuung
+
+## Optional
+
+- [README](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/README.md): features, demo, installation
+- [Operations](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/docs/operations.md): installation, backup, restore, updates, bank formats (German)
+- [Rules for changes to the code](https://raw.githubusercontent.com/krautdawg/openbetreuung/main/AGENTS.md): for contributors (German)

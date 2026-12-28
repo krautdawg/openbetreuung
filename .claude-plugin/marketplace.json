@@ -1,0 +1,17 @@
+{
+  "name": "openbetreuung",
+  "owner": {
+    "name": "OpenBetreuung",
+    "url": "https://github.com/krautdawg/openbetreuung"
+  },
+  "metadata": {
+    "description": "OpenBetreuung: accounts, deadlines and court papers for volunteer legal guardians in Germany."
+  },
+  "plugins": [
+    {
+      "name": "openbetreuung",
+      "source": "./plugins/openbetreuung",
+      "description": "Connects Claude Code to an OpenBetreuung installation over MCP (OAuth sign-in) and adds three tasks: close the month, draft the yearly report, explain where things stand."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenBetreuung: yearly accounts for volunteer guardians in Germany</title>
+<meta name="description" content="Open-source app for volunteer guardians (ehrenamtliche Betreuer) in Germany: keep the accounts, know the deadlines, prepare the papers for the guardianship court. Demo without registration.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b3c7da" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#22384d" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://openbetreuung.saas-killer.com/">
+<link rel="alternate" hreflang="de" href="https://openbetreuung.saas-killer.de/">
+<link rel="alternate" hreflang="en" href="https://openbetreuung.saas-killer.com/">
+<link rel="alternate" hreflang="x-default" href="https://openbetreuung.saas-killer.de/">
+<link rel="icon" href="/app/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app/assets/landing.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="OpenBetreuung">
+<meta property="og:title" content="So the account for the court adds up">
+<meta property="og:description" content="Open-source app for volunteer guardians (ehrenamtliche Betreuer) in Germany: keep the accounts, know the deadlines, prepare the papers for the guardianship court. Demo without registration.">
+<meta property="og:url" content="https://openbetreuung.saas-killer.com/">
+<meta property="og:image" content="https://openbetreuung.saas-killer.com/landing/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="field">
+<header class="top container">
+  <a class="wordmark" href="/" aria-label="OpenBetreuung, home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="M16 1.5c6 0 10.5 4 10.5 9.5S22 20.5 16 20.5 5.5 16.5 5.5 11 10 1.5 16 1.5Zm0 2c-3.200 0-5.200 3-5.200 7.500s2 7.500 5.200 7.500 5.200-3 5.200-7.500-2-7.500-5.200-7.500Z"/><path d="M3 23.5h26V26H3zM3 28.5h26V31H3z"/></svg>OpenBetreuung</a>
+  <nav aria-label="Page"><a href="https://github.com/krautdawg/openbetreuung">Source code</a><a href="/?lang=de" hreflang="de" lang="de">Deutsch</a></nav>
+</header>
+<section class="hero container" id="main">
+  <h1><span>So the account </span><span>for the court </span><span>adds up.</span></h1>
+  <div class="hero-do">
+    <p class="lead">Open-source app for volunteer guardians (ehrenamtliche Betreuer) in Germany, from the bank statement to your signature.</p>
+    <a class="btn btn--primary" href="/app/">Open the demo</a>
+  </div>
+  <dl class="hero-sum">
+    <div><dt>Balance on 1 Dec 2025</dt><dd>€3,218.40</dd></div>
+    <div><dt>Income in the year</dt><dd>+ €16,056.24</dd></div>
+    <div><dt>Expenses in the year</dt><dd>− €16,033.92</dd></div>
+    <div class="total"><dt>Balance on 30 Nov 2026</dt><dd><span class="ds draw" data-state="geprueft">€3,240.72</span></dd><dd class="note">Matches the bank statement. An example with invented figures.</dd></div>
+  </dl>
+</section>
+</div>
+
+<main>
+<section class="section container check" aria-labelledby="h-check">
+  <div class="head"><h2 id="h-check">Two strokes only once the bank statement agrees</h2>
+  <p>One stroke means: calculated. The second follows once your bank names the same amount. If something is missing, you see how much and where.</p></div>
+  <div class="try">
+    <dl class="compare">
+      <div><dt>Calculated</dt><dd><span class="ds before" data-state="offen">€3,253.22</span><span class="ds after draw" data-state="geprueft">€3,240.72</span></dd></div>
+      <div><dt>On the bank statement</dt><dd>€3,240.72</dd></div>
+      <div class="gap"><dt>Missing</dt><dd><span class="before">€12.50</span><span class="after">€0.00</span></dd></div>
+    </dl>
+    <label class="entry"><input type="checkbox"><span><b>Enter this booking</b> 30 Nov, Apotheke am Markt, €12.50. Still pending in the bank file.</span></label>
+  </div>
+</section>
+
+<section class="section container duties" aria-labelledby="h-duties">
+  <h2 id="h-duties">Not everyone has to hand in everything</h2>
+  <table>
+    <thead><tr><th scope="col">Paper</th><th scope="col">Parents, children, siblings, spouses</th><th scope="col">Aunt, neighbour, friend</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">List of assets (Vermögensverzeichnis)</th><td>at the start</td><td>at the start</td></tr>
+      <tr><th scope="row">Yearly report (Jahresbericht)</th><td>every year</td><td>every year</td></tr>
+      <tr><th scope="row">Overview of assets (Vermögensübersicht)</th><td><b>every year</b>, less often only by court order</td><td>only when the guardianship ends</td></tr>
+      <tr><th scope="row">Yearly account (Rechnungslegung)</th><td>only by court order</td><td><b>every year</b></td></tr>
+    </tbody>
+  </table>
+  <p class="source">Applies if you manage the assets. In the single case your court decides. <a href="https://www.gesetze-im-internet.de/bgb/__1859.html">§&nbsp;1859</a>, <a href="https://www.gesetze-im-internet.de/bgb/__1863.html">§&nbsp;1863</a>, <a href="https://www.gesetze-im-internet.de/bgb/__1865.html">§&nbsp;1865</a> and <a href="https://www.gesetze-im-internet.de/bgb/__1872.html">§&nbsp;1872&nbsp;BGB</a>, read on 28 Dec 2026.</p>
+</section>
+
+<section class="section container ledger" aria-labelledby="h-ledger">
+  <figure><picture><source srcset="/landing/img/buchungen-390-en-dark.webp" media="(max-width: 700px) and (prefers-color-scheme: dark)" width="780" height="1688"><source srcset="/landing/img/buchungen-390-en.webp" media="(max-width: 700px)" width="780" height="1688"><source srcset="/landing/img/buchungen-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="/landing/img/buchungen-en.webp" alt="Bookings of a current account in the app: date, payee, purpose and amount, below them the balance underlined twice with the note that it matches the bank. All details are invented." width="1860" height="1440" loading="lazy"></picture></figure>
+  <div class="head"><h2 id="h-ledger">Two equal withdrawals stay two</h2>
+  <p>You load the file from your bank. The app asks where it is not sure and deletes nothing silently. It takes CSV, XLSX, ODS and CAMT.053 and knows the columns of Sparkasse, Volksbank, DKB, ING, Postbank, Commerzbank, comdirect and Tomorrow. So far only Tomorrow (XLSX) has been tested with a real file, the rest with rebuilt ones.</p></div>
+</section>
+
+<div class="field">
+<section class="section container paper" aria-labelledby="h-paper">
+  <div class="paper-text"><h2 id="h-paper">In the end there is a paper to sign</h2>
+  <p>Structured like the forms in North Rhine-Westphalia, Bavaria, Lower Saxony, Baden-Württemberg and Brandenburg, as of December 2026. The law prescribes no form. Your court may set details. The papers are in German.</p>
+  <a href="/landing/beispiel-rechnungslegung.pdf">See an example as PDF</a></div>
+  <figure><img src="/landing/img/papier.webp" alt="Title sheet of a yearly account (Rechnungslegung) with opening balance, income, expenses, a closing balance underlined twice and space for the signature. All details are invented." width="1191" height="1684" loading="lazy"></figure>
+</section>
+</div>
+
+<section class="section container limits" aria-labelledby="h-limits">
+  <h2 id="h-limits">This stays with you</h2>
+  <ul>
+    <li><b>Attach the receipts.</b><span>The list of the app is not a receipt. Statements come from the bank.</span></li>
+    <li><b>Sign and hand in.</b><span>By hand, on paper. The app sends nothing to the court.</span></li>
+    <li><b>Ask your court.</b><span>Advice is free, also from Betreuungsbehörde and Betreuungsverein.</span></li>
+  </ul>
+</section>
+
+<section class="section container ways" aria-labelledby="h-ways">
+  <h2 id="h-ways">Two ways for real data</h2>
+  <div>
+    <article><h3>On your server</h3>
+    <p>Open source (AGPL-3.0), one Docker image with PostgreSQL. Free; updates and backups are yours.</p>
+    <a href="https://github.com/krautdawg/openbetreuung">Guide and source code</a></article>
+    <article id="hosted"><h3>Hosted by us</h3>
+    <p>The same app; we run server, updates and backups.</p>
+    <!--interest--><p>Planned and not bookable yet.</p>
+    <a href="%CONTACT_URL%">Register interest</a>
+    %INTEREST_NOTE%<!--/interest-->
+    <!--signup--><p>Price and trial period are on the sign-up page.</p>
+    <a class="btn" href="%HOSTED_SIGNUP_URL%">Create an account</a><!--/signup--></article>
+  </div>
+</section>
+
+<section class="section container agent" aria-labelledby="h-agent">
+  <h2 id="h-agent">Your AI assistant may propose, you have to confirm</h2>
+  <div><p>MCP server for Claude and others: <code>https://openbetreuung.saas-killer.com/mcp</code>. It reads along and proposes bookings. It cannot finish papers.</p>
+  <p>Off until you switch it on. What it reads, also about the person you care for, goes to its provider.</p></div>
+</section>
+
+<section class="section container close" aria-labelledby="h-close">
+  <h2 id="h-close">Look at a whole year with invented figures</h2>
+  <div class="close-do"><p>No registration. Enter no real data: everyone can read it.</p>
+  <a class="btn btn--primary" href="/app/">Open the demo</a></div>
+</section>
+</main>
+
+<footer class="container foot">
+  <p>OpenBetreuung sorts your entries and reminds you of deadlines. It gives no advice on your case and does not replace information from your court.</p>
+  <!--signup--><nav aria-label="Contracts"><a href="%HOSTED_HOME%/kuendigen?lang=en">Cancel contracts here</a><a href="%HOSTED_HOME%/widerrufen?lang=en">Withdraw from a contract</a></nav><!--/signup-->
+  %FOOTER%
+</footer>
+</body>
+</html>
