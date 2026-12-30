@@ -9,7 +9,7 @@
 
 Quelloffene Web-App für ehrenamtliche rechtliche Betreuerinnen und Betreuer in Deutschland. Sie führt die Konten der betreuten Person, kennt die Fristen und erstellt die Papiere für das Betreuungsgericht. [English summary](#english)
 
-![Buchungen eines Girokontos in der App, unten der Bestand mit zwei Strichen und dem Hinweis, dass er mit der Bank stimmt. Alle Angaben erfunden.](src/landing/img/buchungen-de.webp)
+[![Ablauf in 28 Sekunden: Beim Girokonto fehlen 12,50 Euro, die Bankdatei wird eingelesen, zwei Striche zeigen, dass es mit der Bank stimmt, daraus wird die Rechnungslegung. Alle Angaben erfunden.](docs/media/openbetreuung-de.gif)](docs/media/openbetreuung-de.mp4)
 
 **[Demo öffnen](https://openbetreuung.saas-killer.de/app/anmelden)**: zwei erfundene Betreuungen mit einem abgeschlossenen Jahr, ohne Registrierung. Bitte keine echten Daten eintragen. **[Beispiel einer Rechnungslegung (PDF)](src/landing/beispiel-rechnungslegung.pdf)**
 
@@ -82,6 +82,8 @@ npx @fission-ai/openspec validate --all --strict
 Starte immer nur eine Testsuite auf einmal. Regeln im Code: [AGENTS.md](AGENTS.md). Fachlicher Entwurf: `openspec/changes/betreuung-core/`.
 
 ## English
+
+[![The flow in 28 seconds: a current account is off by 12.50 euros, the bank file is imported, two lines show that it matches the bank, and the yearly account follows. All data invented.](docs/media/openbetreuung-en.gif)](docs/media/openbetreuung-en.mp4)
 
 OpenBetreuung is an open-source web app for volunteer legal guardians (ehrenamtliche Betreuer) in Germany. It keeps the accounts of the person you care for, knows the deadlines and prepares the papers for the guardianship court (Betreuungsgericht). A sum gets its second stroke only when the bank statement or the counted cash agrees. App, landing page, mails and the guide for agents are in German and English; the papers for the court are in German. [Open the demo](https://openbetreuung.saas-killer.com/app/anmelden) (invented data, no registration). It gives no advice on the single case. Bank files come in as CSV, XLSX, ODS or CAMT.053; only Tomorrow (XLSX) has been tested with a real export, the other formats with rebuilt files. [User guide](docs/guide.md) · [Connecting agents](docs/agents.md#english) · [Plugin for Claude Code](plugins/openbetreuung/README.md#english) · [Release notes](docs/releases/v0.1.0.md#english)
 
