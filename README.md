@@ -34,6 +34,8 @@ Sparkasse, Volksbank, DKB, ING, Postbank, Commerzbank, comdirect und Tomorrow (C
 
 ## KI-Assistenten (MCP-Server)
 
+[![OpenBetreuung MCP server](https://glama.ai/mcp/servers/krautdawg/openbetreuung/badges/score.svg)](https://glama.ai/mcp/servers/krautdawg/openbetreuung)
+
 OpenBetreuung hat einen MCP-Server unter `/mcp`. Der Zugriff auf Betreuungen ist aus, bis ein Admin ihn einschaltet. Ein Assistent liest dann mit den Rechten der Person, die ihn verbunden hat, und schlägt Buchungen, Kontakte und Entwürfe vor. Bestätigen, abschließen, einreichen und löschen kann nur ein Mensch. Was der Assistent liest, geht an seinen Anbieter. Anleitung: [docs/agents.md](docs/agents.md)
 
 ```sh
